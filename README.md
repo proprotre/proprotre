@@ -1,57 +1,34 @@
-<div dsplay="inline-block">
- 
- <h1 align="left">Gabriel Badaró</h1>
-  <a href="https://www.linkedin.com/in/gabriel-badar%C3%B3-942b24219/">
-    <img width="80px" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/linkedin/linkedin-original.svg" alt="linkedin" style="vertical-align:top;">
-  </a>
-</div>
+# Gabriel Badaró
 
+### Desenvolvedor de Software | Delphi | C# | Integrações de Sistemas
 
+Desenvolvedor de software com experiência em desenvolvimento e manutenção de sistemas, integrações e soluções financeiras. Atuação com **Delphi**, **C#**, APIs, DLLs, troca de arquivos e ambientes **TEF/PIX**.
 
+Experiência complementar com aplicações Android em Kotlin, automação de testes, bancos de dados relacionais e análise de logs com Elasticsearch. Parte dos componentes e integrações desenvolvidos profissionalmente envolve sistemas corporativos e não possui código-fonte público.
 
+## Competências
 
-</br>
-</br>
+- **Linguagens:** Delphi, C#, PHP, Python, Java, Kotlin, VB6 e VB.NET
+- **Plataformas:** .NET, Windows Forms, Lazarus e Flutter
+- **Integrações:** APIs, DLLs, TEF, PIX e troca de arquivos
+- **Dados:** SQL, MySQL e SQLite
+- **Ferramentas:** Git, Docker, Azure e Elasticsearch
+- **Qualidade:** testes funcionais, regressão, desempenho e automação
 
-## Seja bem vindos, Devs!!
+## Projetos em destaque
 
-Tenho 27 anos, moro em São Paulo no Brasil, amo estudar e aprender novas tecnologias, se perguntar para mim qual é o meu hobby favorito, respondo com toda certeza que é 🖥️programar e 📚estudar, para alguns o hobby pode ser jogar um 🎮game, mas sinceramente, quando estou programando a hora voa e o tempo passa muito rápido, amo de coração a tecnologia, desde que descobri essa área de desenvolvimento, encontrei um novo amor❤️!
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [CodeBooker](https://codebooker.codecomputer.com.br) | Aplicação web para gestão de agendamentos | PHP, MySQL, JavaScript |
+| [Lupax](https://www.lupax.com.br) | Sistema web para negócios imobiliários | PHP, MySQL, Google Maps API |
+| [Sistema PDV](https://github.com/proprotre/Sistema_PDV_Csharp) | Aplicação desktop com cadastro e fluxo básico de recebimento | C#, Windows Forms, EF Core, SQLite |
+| [Manipulação de planilhas](https://github.com/proprotre/Planilhas) | Aplicação desktop para trabalhar com arquivos Excel | C#, Windows Forms, EPPlus |
+| [Portfólio](https://proprotre.github.io/Badaro/) | Apresentação de projetos e tecnologias | HTML, CSS |
 
-<p align="center">
-  <img src="https://i.imgur.com/Jlfglot.png" width="350">
-</p>
+## Contato
 
-### 🖥️ Tecnologias e Ferramentas: 
-<code><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" title = "HTML5"/></code>
-<code><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg" title = "CSS3"/></code>
-<code><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title = "JAVASCRIPT"/></code>
-<code><img width="40px" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/python/python-original.svg" title = "PYTHON"/></code>
-<code><img width="40px" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/flask/flask-original.svg" title = "FLASK"/></code>
-<code><img width="40px" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/fastapi/fastapi-original.svg" title = "FASTAPI"/></code>
-<code><img width="40px" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/selenium/selenium-original.svg" title = "SELENIUM"/></code>
-<code><img width="40px" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/php/php-original.svg" title = "PHP"/></code>
-<code><img width="40px" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/react/react-original.svg" title = "REACT"/></code>
-<code><img width="40px" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/sqlalchemy/sqlalchemy-original.svg" title = "SQLALCHEMY"/></code>
-<code><img width="40px" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/pandas/pandas-original.svg" title = "PANDAS"/></code>
-<code><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" title = "MYSQL"/></code>
-<code><img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" title = "ANDROID"/></code>
-<code><img width="40px" src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg" title = "CSharp"/></code>
-<code><img width="40px" src="https://github.com/devicons/devicon/blob/master/icons/bootstrap/bootstrap-original.svg" title = "Bootstrap 5"/></code>
+- [LinkedIn](https://www.linkedin.com/in/gabriel-badar%C3%B3-942b24219/)
+- [Portfólio](https://proprotre.github.io/Badaro/)
+- [GitHub](https://github.com/proprotre)
 
-
-</br>
-</br>
-<div display="inline-block">
- <p align="left">📚 Tenho estudado PHP, C#, Python;</p>
- <p align="left">Amo estudar ❤️ !  Ainda mais quando estou acompanhado da minha xicará de café ☕ ;</p>
-</div>
-
-</p>
-</br>
-
-<p align="center">
-<a href="[https://github.com/jeniblodev](https://www.linkedin.com/in/gabriel-badar%C3%B3-942b24219/)">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=proprotre&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=proprotre&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
+---
