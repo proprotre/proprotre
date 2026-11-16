@@ -1,14 +1,15 @@
 # Gabriel Badaró
 
-### Desenvolvedor de Software | Delphi | C# | Integrações de Sistemas
+### Desenvolvedor de Software | Delphi | C# | Python | PHP | Integrações de Sistemas
 
-Desenvolvedor de software com experiência em desenvolvimento e manutenção de sistemas, integrações e soluções financeiras. Atuação com **Delphi**, **C#**, APIs, DLLs, troca de arquivos e ambientes **TEF/PIX**.
+Desenvolvedor de software com experiência em desenvolvimento e manutenção de sistemas, integrações e soluções financeiras. Experiência avançada com **Delphi**, **C#**, **Python** e **PHP**, além de APIs, DLLs, troca de arquivos e ambientes **TEF/PIX**.
 
 Experiência complementar com aplicações Android em Kotlin, automação de testes, bancos de dados relacionais e análise de logs com Elasticsearch. Parte dos componentes e integrações desenvolvidos profissionalmente envolve sistemas corporativos e não possui código-fonte público.
 
 ## Competências
 
-- **Linguagens:** Delphi, C#, PHP, Python, Java, Kotlin, VB6 e VB.NET
+- **Linguagens principais (experiência avançada):** Delphi, C#, Python e PHP
+- **Outras linguagens:** Java, Kotlin, VB6 e VB.NET
 - **Plataformas:** .NET, Windows Forms, Lazarus e Flutter
 - **Integrações:** APIs, DLLs, TEF, PIX e troca de arquivos
 - **Dados:** SQL, MySQL e SQLite
