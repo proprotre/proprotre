@@ -6,14 +6,16 @@ Desenvolvedor de software com experiência em desenvolvimento e manutenção de 
 
 Experiência complementar com aplicações Android em Kotlin, automação de testes, bancos de dados relacionais e análise de logs com Elasticsearch. Parte dos componentes e integrações desenvolvidos profissionalmente envolve sistemas corporativos e não possui código-fonte público.
 
+Destaque: criei uma ferramenta de análise de logs que reduziu uma tarefa de 1 dia de trabalho para menos de 2 segundos. Desde 2022 também desenvolvo e mantenho sistemas web pela minha empresa, a [CodeComputer](https://codecomputer.com.br).
+
 ## Competências
 
 - **Linguagens principais (experiência avançada):** Delphi, C#, Python e PHP
 - **Outras linguagens:** Java, Kotlin, VB6 e VB.NET
-- **Plataformas:** .NET, Windows Forms, Lazarus e Flutter
+- **Plataformas:** .NET (até .NET 8), Windows Forms, Lazarus e Flutter
 - **Integrações:** APIs, DLLs, TEF, PIX e troca de arquivos
 - **Dados:** SQL, MySQL e SQLite
-- **Ferramentas:** Git, Docker, Azure e Elasticsearch
+- **Ferramentas:** Git, Docker, Azure, Elasticsearch, Postman e Insomnia
 - **Qualidade:** testes funcionais, regressão, desempenho e automação
 
 ## Projetos em destaque
@@ -31,5 +33,6 @@ Experiência complementar com aplicações Android em Kotlin, automação de tes
 - [LinkedIn](https://www.linkedin.com/in/gabriel-badar%C3%B3-942b24219/)
 - [Portfólio](https://proprotre.github.io/Badaro/)
 - [GitHub](https://github.com/proprotre)
+- E-mail: proprotre@gmail.com
 
 ---
